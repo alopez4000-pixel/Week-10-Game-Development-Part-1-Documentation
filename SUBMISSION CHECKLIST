@@ -1,0 +1,43 @@
+# Week 10 Submission Checklist
+
+## Environment
+
+- [ ] The Visual Basic WPF Application opens in Visual Studio.
+- [ ] The empty project runs without an immediate error.
+- [ ] A readable screenshot of the running empty project is included.
+
+## Study and documentation
+
+- [ ] The assigned VB.NET retro game playlist was reviewed.
+- [ ] `docs/DEVELOPMENT_DOCUMENT.md` is complete.
+- [ ] `docs/REFERENCE_STUDY_NOTES.md` is complete.
+- [ ] `docs/ASSET_MANIFEST.md` is complete.
+- [ ] `docs/TEST_LOG.md` contains the preparation checks.
+- [ ] The plan explains what will be kept, changed, or replaced.
+- [ ] `README.md` is in the immediate repository root.
+- [ ] The README maps every requirement to an exact path.
+
+## Assets and evidence
+
+- [ ] At least three intentional visual assets or labeled drafts are included.
+- [ ] Every external asset has a source and license or permission record.
+- [ ] Required screenshots are in `evidence/screenshots/`.
+- [ ] The Discord screenshot is in `evidence/discord/`.
+- [ ] Evidence filenames are descriptive and match the README map.
+
+## Git
+
+- [ ] `.gitignore` is in the root.
+- [ ] Generated folders such as `.vs/`, `bin/`, and `obj/` are not committed.
+- [ ] The project shell, assets, documents, and evidence are committed.
+- [ ] At least four meaningful commits are visible.
+- [ ] The final changes are pushed to GitHub.
+
+## Access and Canvas
+
+- [ ] The repository is public.
+- [ ] The exact link opens in a private or incognito browser window.
+- [ ] The root README appears immediately.
+- [ ] No password, key, private token, or private personal data is included.
+- [ ] I submitted one direct repository link in Canvas.
+- [ ] I did not submit a broad folder, local file, ZIP-only package, or inaccessible drive.
