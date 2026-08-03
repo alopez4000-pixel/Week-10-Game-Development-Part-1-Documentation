@@ -4,23 +4,23 @@ Complete this list in order. Week 10 prepares the game project. The full dungeon
 
 ## 1. Read and study
 
-- [ ] I reviewed the Week 10 context area.
-- [ ] I read every submission requirement.
-- [ ] I marked each yellow starred requirement.
-- [ ] I previewed the assigned VB.NET retro game playlist.
+- [COMPLETE] I reviewed the Week 10 context area.
+- [COMPLETE] I read every submission requirement.
+- [COMPLETE] I marked each yellow starred requirement.
+- [COMPLETE] I previewed the assigned VB.NET retro game playlist.
 - [ ] I recorded at least three observations about its screens, actions, assets, or structure.
 
 ## 2. Create the repository root
 
-- [ ] My root folder is named `CS120_Week10_DungeonGame`.
-- [ ] `README.md` is in the immediate root.
-- [ ] `.gitignore` is in the immediate root.
+- [COMPLETE] My root folder is named `CS120_Week10_DungeonGame`.
+- [COMPLETE] `README.md` is in the immediate root.
+- [COMPLETE] `.gitignore` is in the immediate root.
 - [ ] I created `src/`, `assets/`, `docs/`, and `evidence/`.
 - [ ] I made the first Git commit after creating the structure.
 
 ## 3. Prepare the Visual Studio environment
 
-- [ ] I selected Visual Basic.
+- [COMPLETE] I selected Visual Basic.
 - [ ] I selected `WPF Application`.
 - [ ] I did not select `WPF Application (.NET Framework)`.
 - [ ] I saved the solution inside `src/DungeonGame/`.
