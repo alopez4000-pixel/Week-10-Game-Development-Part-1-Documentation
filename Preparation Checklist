@@ -15,23 +15,23 @@ Complete this list in order. Week 10 prepares the game project. The full dungeon
 - [COMPLETE] My root folder is named `CS120_Week10_DungeonGame`.
 - [COMPLETE] `README.md` is in the immediate root.
 - [COMPLETE] `.gitignore` is in the immediate root.
-- [ ] I created `src/`, `assets/`, `docs/`, and `evidence/`.
-- [ ] I made the first Git commit after creating the structure.
+- [COMPLETE] I created `src/`, `assets/`, `docs/`, and `evidence/`.
+- [COMPLETE] I made the first Git commit after creating the structure.
 
 ## 3. Prepare the Visual Studio environment
 
 - [COMPLETE] I selected Visual Basic.
-- [ ] I selected `WPF Application`.
-- [ ] I did not select `WPF Application (.NET Framework)`.
-- [ ] I saved the solution inside `src/DungeonGame/`.
-- [ ] I ran the empty project.
-- [ ] I saved a screenshot of the empty project running.
+- [COMPLETE] I selected `WPF Application`.
+- [COMPLETE] I did not select `WPF Application (.NET Framework)`.
+- [COMPLETE] I saved the solution inside `src/DungeonGame/`.
+- [COMPLETE] I ran the empty project.
+- [COMPLETE] I saved a screenshot of the empty project running.
 
 ## 4. Complete the documents
 
-- [ ] I completed `docs/DEVELOPMENT_DOCUMENT.md`.
-- [ ] I completed `docs/REFERENCE_STUDY_NOTES.md`.
-- [ ] I completed `docs/ASSET_MANIFEST.md`.
+- [INCOMPLETE] I completed `docs/DEVELOPMENT_DOCUMENT.md`.
+- [INCOMPLETE] I completed `docs/REFERENCE_STUDY_NOTES.md`.
+- [INCOMPLETE] I completed `docs/ASSET_MANIFEST.md`.
 - [ ] I defined the player, world, goal, screens, variables, actions, risks, and milestones.
 - [ ] I explained what I will keep, change, or replace after studying the tutorial game.
 
@@ -56,5 +56,5 @@ Complete this list in order. Week 10 prepares the game project. The full dungeon
 - [ ] The root README maps every graded requirement to an exact path.
 - [ ] At least four meaningful commits are visible.
 - [ ] All final changes are committed and pushed.
-- [ ] The public repository link opens in a private browser window.
+- [COMPLETE] The public repository link opens in a private browser window.
 - [ ] I submitted only the repository I want graded.
