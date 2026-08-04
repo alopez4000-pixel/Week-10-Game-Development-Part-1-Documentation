@@ -12,10 +12,10 @@
 - [COMPLETE] `docs/DEVELOPMENT_DOCUMENT.md` is complete.
 - [COMPLETE] `docs/REFERENCE_STUDY_NOTES.md` is complete.
 - [COMPLETE] `docs/ASSET_MANIFEST.md` is complete.
-- [ ] `docs/TEST_LOG.md` contains the preparation checks.
-- [ ] The plan explains what will be kept, changed, or replaced.
-- [ ] `README.md` is in the immediate repository root.
-- [ ] The README maps every requirement to an exact path.
+- [COMPLETE] `docs/TEST_LOG.md` contains the preparation checks.
+- [COMPLETE] The plan explains what will be kept, changed, or replaced.
+- [COMPLETE] `README.md` is in the immediate repository root.
+- [COMPLETE] The README maps every requirement to an exact path.
 
 ## Assets and evidence
 
