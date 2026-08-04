@@ -8,7 +8,7 @@ Complete this list in order. Week 10 prepares the game project. The full dungeon
 - [COMPLETE] I read every submission requirement.
 - [COMPLETE] I marked each yellow starred requirement.
 - [COMPLETE] I previewed the assigned VB.NET retro game playlist.
-- [ ] I recorded at least three observations about its screens, actions, assets, or structure.
+- [COMPLETE] I recorded at least three observations about its screens, actions, assets, or structure.
 
 ## 2. Create the repository root
 
@@ -29,8 +29,8 @@ Complete this list in order. Week 10 prepares the game project. The full dungeon
 
 ## 4. Complete the documents
 
-- [INCOMPLETE] I completed `docs/DEVELOPMENT_DOCUMENT.md`.
-- [INCOMPLETE] I completed `docs/REFERENCE_STUDY_NOTES.md`.
+- [COMPLETE] I completed `docs/DEVELOPMENT_DOCUMENT.md`.
+- [COMPLETE] I completed `docs/REFERENCE_STUDY_NOTES.md`.
 - [INCOMPLETE] I completed `docs/ASSET_MANIFEST.md`.
 - [ ] I defined the player, world, goal, screens, variables, actions, risks, and milestones.
 - [ ] I explained what I will keep, change, or replace after studying the tutorial game.
@@ -39,16 +39,16 @@ Complete this list in order. Week 10 prepares the game project. The full dungeon
 
 - [ ] I included at least three intentional visual assets or clearly labeled drafts.
 - [ ] Every asset or draft has a descriptive filename.
-- [ ] Every asset has a source, creator, license or permission, edits, and planned use.
-- [ ] I did not use any asset with unclear permission.
+- [COMPLETE] Every asset has a source, creator, license or permission, edits, and planned use.
+- [COMPLETE] I did not use any asset with unclear permission.
 
 ## 6. Review and communicate
 
-- [ ] I opened the empty project again and confirmed that it runs.
+- [COMPLETE] I opened the empty project again and confirmed that it runs.
 - [ ] I completed the preparation checks in `docs/TEST_LOG.md`.
-- [ ] I posted the required preparation update in Discord.
-- [ ] I saved the Discord screenshot in `evidence/discord/`.
-- [ ] I saved the WPF screenshot in `evidence/screenshots/`.
+- [COMPLETE] I posted the required preparation update in Discord.
+- [COMPLETE] I saved the Discord screenshot in `evidence/discord/`.
+- [COMPLETE] I saved the WPF screenshot in `evidence/screenshots/`.
 
 ## 7. Submit
 
@@ -57,4 +57,4 @@ Complete this list in order. Week 10 prepares the game project. The full dungeon
 - [ ] At least four meaningful commits are visible.
 - [ ] All final changes are committed and pushed.
 - [COMPLETE] The public repository link opens in a private browser window.
-- [ ] I submitted only the repository I want graded.
+- [COMPLETE] I submitted only the repository I want graded.
