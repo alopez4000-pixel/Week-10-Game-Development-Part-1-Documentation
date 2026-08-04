@@ -6,6 +6,8 @@ Use one row for every image, icon, sound, font, video, dataset, library, or othe
 |---|---|---|---|---|---|---|---|
 | example-room.png | Ready | Image | Your name | Original work | Original work | Cropped to 800 x 500 | Main game room |
 | maze.png | ready | Image | Alexa Lopez | original work | cropped 600 x 600 | Maze room background |
+| player.png.| ready | Image | ALexa LOpez |Orgininal Work| cropped 25 x 25 | player |
+| artifact.png | ready | Image | Alexa Lopez | Orginical Work | cropped 10 x 10 | artifacts | 
 ## Status choices
 
 - **Planned:** You know what is needed, but the final file is not ready.
