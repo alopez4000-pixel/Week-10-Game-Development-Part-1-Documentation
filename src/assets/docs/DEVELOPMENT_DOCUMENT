@@ -2,21 +2,22 @@
 
 ## Project
 
-- Project name:
-- Course and assignment:
-- Developer or team:
-- Date started:
-- Technology or language:
+- Project name: Maze Explorer
+- Course and assignment: 
+- Developer or team: Alexa Lopez (Individual Project)
+- Date started: 8/1/2026
+- Technology or language: VB.net 
 
 ## Brief
-
+  
 ### Goal
-
-Write one sentence that explains what you are preparing or building.
-
+ I am preparing to build a game that takes place in a maze.
 ### User or player
 
 Who will use or play this project? What should they be able to understand and do?
+
+anyone can play this game. The player should be able to understand that the point of the game is to 
+explore the maze and be able to look into the ancient artifacts that are inside the maze.
 
 ### Required deliverables
 
@@ -28,9 +29,14 @@ Who will use or play this project? What should they be able to understand and do
 
 Explain the world, situation, or real problem that gives the project meaning. You may create a new backstory or adapt one from earlier work when the assignment permits it.
 
-## Product definition
+An ancient maze was was recently uncovered and it is the players jobs to explore the maze and uncover the 
+artifacts hidden in the maze.
 
+## Product definition
 Describe the smallest complete version you expect to build and test.
+
+The smallest version i explext to build is a maze with a small box that represents the player.
+The player should be able to explore the maze without glitches or errors.
 
 ## Reference study and adaptation
 
@@ -38,23 +44,31 @@ Describe the smallest complete version you expect to build and test.
 |---|---|---|---|
 | Example: The tutorial begins with a title screen | Keep | The player needs a clear entry point | Add title screen to the screen map |
 
+| The tutorial shows an idea on how the game is going to look before coding anything | keep | That would be a good way to plan out the layout of the maze | creates an idea of the maze itself. |
+| The tutorial adds Loops | Keep | To restart the Players progress | adds a procedure that can reset the users progress
+| The tutorial Creates a paddle | Change | create an object that represents the plalyer | adds an object the player can use to move around the maze| 
 ## Systems and screens
 
 | System or screen | Input | Action | Output |
 |---|---|---|---|
 | Example: Main menu | Start button | Opens the game | Game screen appears |
-
+|Loops| reset button | resets the game | undoes the players progress |
+|Player| object that represents player | players clicks the arrows key | the object moves|
+|MazeWalls| a barrier| stops actions| players cannot pass|
 ## Information containers
 
 | Variable, property, list, or table | Data type | Purpose | Example value |
 |---|---|---|---|
 | Example: playerHealth | Integer | Stores current health | 100 |
-
-## Actions
+|ArtifactTxt| string | stores artificats info | "the ancient pottery depicts humanoid figures dancing"|
+|GameSummary| string | tells the player the summary of their finds| "player found item1/item3/item/4"
+##
 
 | Function, procedure, method, or event | Purpose | Input | Result |
 |---|---|---|---|
 | Example: CalculateDamage | Calculates attack damage | Attack power | Damage amount |
+| PlayerMovement | uses the arrow keys to move the player | press arrow keys | player moves|
+| ExitMaze| ends the game when the player reaches the end of the maze | player reaches the end | game ends|
 
 ## Environment
 
