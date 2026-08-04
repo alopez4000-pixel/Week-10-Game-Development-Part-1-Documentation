@@ -72,27 +72,29 @@ The player should be able to explore the maze without glitches or errors.
 
 ## Environment
 
-- Required editor:
-- Required workload or SDK:
-- Project template:
-- Required packages or libraries:
-- Operating system or device:
-- Proof that setup works:
+- Required editor: Visual Studio
+- Required workload or SDK: .Net Desktop Development
+- Project template: WPF Application (visual Basic)
+- Required packages or libraries: Default WPF libraries
+- Operating system or device: Windows
+- Proof that setup works: The empty WPF Project runs successfully
 
 ## Assets
 
 Link to the Asset Manifest and list the assets needed for the first working version.
-
+-background
+-object to represents player
+-Artifact objects
 ## Milestones
 
 | Milestone | Definition of done | Target date | Status |
-|---|---|---|---|
 | Project setup | Empty project runs and is committed | | |
-
+|Planning Documents
+|Assets
 ## Questions and decisions
 
 | Date | Question or problem | Source used | Decision or answer | Next action |
-|---|---|---|---|---|
+|August 2nd| how can i build a maze| previous projects |i will analyze the code for week 2-5 and see what i can do| build a maze|
 
 ## Risks
 
