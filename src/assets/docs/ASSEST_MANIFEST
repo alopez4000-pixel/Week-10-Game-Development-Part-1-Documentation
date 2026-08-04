@@ -5,7 +5,7 @@ Use one row for every image, icon, sound, font, video, dataset, library, or othe
 | Final filename | Status | Asset type | Source or creator | Source link | License or permission | Changes made | Planned use |
 |---|---|---|---|---|---|---|---|
 | example-room.png | Ready | Image | Your name | Original work | Original work | Cropped to 800 x 500 | Main game room |
-
+| maze.png | ready | Image | Alexa Lopez | original work | cropped 600 x 600 | Maze room background |
 ## Status choices
 
 - **Planned:** You know what is needed, but the final file is not ready.
